@@ -1,6 +1,6 @@
 # Public projects
 
-[🇧🇷 Português](README.md) · 🇺🇸 English
+[← Back to portfolio](../README.en.md) · [🇧🇷 Português](README.md) · 🇺🇸 English
 
 Public repositories with examples of test automation, API testing, and study materials.
 
@@ -15,7 +15,7 @@ Public repositories with examples of test automation, API testing, and study mat
 
 - [Testes_API_NodeJS](https://github.com/AnaCarolinaSantos-qa/Testes_API_NodeJS) — API testing exercises with Node.js, Mocha, Chai, and Supertest.
 - [zapLink](https://github.com/AnaCarolinaSantos-qa/zapLink) — a virtual service-booking app with Vue.js, Node.js, and MongoDB, including API tests.
-- [API_Restful_Sinatra](https://github.com/AnaCarolinaSantos-qa/API_Restful_Sinatra) — a Sinatra API with RSpec and MongoDB tests.
+- [API_Restful_Sinatra](https://github.com/AnaCarolinaSantos-qa/API_Restful_Sinatra) — a Sinatra API with MongoDB, tested with RSpec.
 - [rocklov](https://github.com/AnaCarolinaSantos-qa/rocklov) — a course project with API and web scenarios using Ruby, RSpec, and Cucumber.
 
 ## Study materials

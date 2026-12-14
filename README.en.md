@@ -8,7 +8,7 @@
 
 I help product teams ship with confidence: I turn business risks into a clear test strategy, put the right automation at each layer of the pipeline, and use observability to catch problems before users do.
 
-I have more than 15 years in software quality, covering web, mobile, and API automation, performance testing, observability, and event-driven architecture.
+I have more than 15 years of experience in software quality, covering web, mobile, and API automation, performance testing, observability, and event-driven architecture.
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/anacarolinadasantos/) · [GitHub](https://github.com/AnaCarolinaSantos-qa)
 
@@ -46,4 +46,4 @@ I am exploring AI Engineering for quality, such as LLM evaluation and RAG. The t
 
 ---
 
-<sub>All content in this portfolio follows the [intellectual property policy](docs/intellectual-property.en.md): no client or employer data, and examples and metrics are synthetic.</sub>
+<sub>All content in this portfolio follows the [intellectual property policy](docs/intellectual-property.en.md): no client or employer data, and the scenarios and metrics in the case studies are synthetic.</sub>
