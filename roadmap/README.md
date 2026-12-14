@@ -2,7 +2,7 @@
 
 🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-> **Em exploração.** Os tópicos abaixo são interesses e estudos em andamento ou futuros. Não são projetos concluídos nem competências comprovadas por entregas neste repositório.
+> **Em exploração.** Tópicos que estou estudando agora.
 
 | Tópico | Status |
 | --- | --- |
@@ -12,4 +12,4 @@
 | Governança de autonomia, limites e trilhas de auditoria | 🔍 Em exploração |
 | Exemplos sintéticos de AI-powered Quality Engineering | 🔍 Em exploração |
 
-Uma entrada só será marcada como concluída quando houver artefato público verificável.
+Cada tópico ganha link para o projeto público correspondente quando ele for publicado.

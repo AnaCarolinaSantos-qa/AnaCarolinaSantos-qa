@@ -2,7 +2,7 @@
 
 🇧🇷 Português · [🇺🇸 English](risk-based-quality-strategy.en.md)
 
-> **Cenário sintético.** Empresa, sistema, números e nomes foram criados para demonstração. Não representam nenhum cliente, empregador ou projeto real, conforme a [política de propriedade intelectual](../docs/intellectual-property.md).
+> **Exemplo ilustrativo.** Este estudo mostra como estruturo uma estratégia de qualidade baseada em risco. Empresa, sistema, números e nomes são fictícios e não representam nenhum cliente, empregador ou projeto real.
 
 ## Resumo
 
@@ -10,9 +10,9 @@
 | --- | --- |
 | **Contexto** | *Agendou*, plataforma fictícia de agendamento online para clínicas, com web, app mobile e API pública. |
 | **Problema** | Releases lentas, regressões chegando à produção e uma suíte de UI grande, lenta e instável. |
-| **Meu papel** | QA Lead responsável pela estratégia de qualidade de três times de produto. |
+| **Papel** | QA Lead responsável pela estratégia de qualidade de três times de produto. |
 | **Abordagem** | Mapa de riscos, redistribuição da automação entre camadas, quality gates no pipeline e monitoramento em produção. |
-| **Resultado (sintético)** | Feedback de pipeline de 70 para 15 minutos e incidentes críticos por trimestre de 6 para 1. |
+| **Resultado (ilustrativo)** | Feedback de pipeline de 70 para 15 minutos e incidentes críticos por trimestre de 6 para 1. |
 
 ## 1. Contexto
 
@@ -20,7 +20,7 @@ A *Agendou* cresceu rápido. Três times entregavam na mesma base de código, e 
 
 ## 2. Diagnóstico
 
-Antes de propor qualquer ferramenta, levantei onde o risco realmente estava:
+Antes de propor qualquer ferramenta, o primeiro passo é levantar onde o risco realmente está:
 
 - **Incidentes dos últimos 6 meses:** a maioria vinha de integrações (pagamento, notificações por SMS e e-mail) e não da interface.
 - **Fluxos críticos para o negócio:** agendar, remarcar, cancelar e pagar.
@@ -56,7 +56,7 @@ A arquitetura dessas camadas está em [Arquitetura de qualidade no pipeline](../
 | Semanas 9–10 | Cenários de carga e alertas de produção; acordo de quality gates com os times. |
 | Contínuo | Revisão mensal dos riscos e dos incidentes, com ajuste da estratégia. |
 
-## 6. Resultados (sintéticos)
+## 6. Resultados (ilustrativos)
 
 | Indicador | Antes | Depois |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ A arquitetura dessas camadas está em [Arquitetura de qualidade no pipeline](../
 | Regressão manual antes da release | 2 dias | 2 horas |
 | Incidentes críticos por trimestre | 6 | 1 |
 
-## 7. O que eu levaria para o próximo time
+## 7. Lições da abordagem
 
 - Uma suíte enxuta e focada nos riscos certos gera mais confiança do que centenas de testes sem critério.
 - Um mapa de riscos simples alinha produto, engenharia e QA melhor do que uma métrica de cobertura.

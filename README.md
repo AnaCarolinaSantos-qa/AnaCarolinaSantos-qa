@@ -29,7 +29,6 @@ São mais de 15 anos em qualidade de software, passando por automação web, mob
 
 | Projeto | O que demonstra |
 | --- | --- |
-| [robot_framework_qa_starter](https://github.com/AnaCarolinaSantos-qa/robot_framework_qa_starter) | Laboratório com exemplos de API, UI, mobile, acessibilidade e performance com Robot Framework. |
 | [testes-e2e-com-cypress](https://github.com/AnaCarolinaSantos-qa/testes-e2e-com-cypress) | Cenários ponta a ponta com Cypress para cadastro, login, sessão e CRUD. |
 | [Testes_API_NodeJS](https://github.com/AnaCarolinaSantos-qa/Testes_API_NodeJS) | Testes de API com Node.js, Mocha, Chai e Supertest. |
 | [zapLink](https://github.com/AnaCarolinaSantos-qa/zapLink) | Aplicação de agenda virtual em Vue.js, Node.js e MongoDB, com testes da API. |
@@ -42,8 +41,8 @@ São mais de 15 anos em qualidade de software, passando por automação web, mob
 
 ## Explorando agora
 
-Estudo aplicações de AI Engineering para qualidade, como avaliação de LLMs e RAG. Os tópicos estão no [roadmap de exploração](roadmap/README.md) e só serão marcados como concluídos quando houver artefato público.
+Estudo aplicações de AI Engineering para qualidade, como avaliação de LLMs e RAG. Os tópicos estão no [roadmap de exploração](roadmap/README.md) e ganham link aqui quando virarem projeto público.
 
 ---
 
-<sub>Todo o conteúdo deste portfólio segue a [política de propriedade intelectual](docs/intellectual-property.md): nada de dados de clientes ou empregadores, e os cenários e métricas dos estudos de caso são sintéticos.</sub>
+<sub>Este portfólio não contém dados de clientes ou empregadores. Os cenários e métricas dos estudos de caso são sintéticos.</sub>

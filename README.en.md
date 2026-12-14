@@ -29,7 +29,6 @@ I have more than 15 years of experience in software quality, covering web, mobil
 
 | Project | What it shows |
 | --- | --- |
-| [robot_framework_qa_starter](https://github.com/AnaCarolinaSantos-qa/robot_framework_qa_starter) | An automation lab with API, UI, mobile, accessibility, and performance examples in Robot Framework. |
 | [testes-e2e-com-cypress](https://github.com/AnaCarolinaSantos-qa/testes-e2e-com-cypress) | End-to-end Cypress scenarios for sign-up, login, sessions, and CRUD. |
 | [Testes_API_NodeJS](https://github.com/AnaCarolinaSantos-qa/Testes_API_NodeJS) | API testing with Node.js, Mocha, Chai, and Supertest. |
 | [zapLink](https://github.com/AnaCarolinaSantos-qa/zapLink) | A virtual service-booking app built with Vue.js, Node.js, and MongoDB, with API tests. |
@@ -42,8 +41,8 @@ I have more than 15 years of experience in software quality, covering web, mobil
 
 ## Exploring now
 
-I am exploring AI Engineering for quality, such as LLM evaluation and RAG. The topics are in the [exploration roadmap](roadmap/README.en.md) and will only be marked as done once there is a public artifact.
+I am exploring AI Engineering for quality, such as LLM evaluation and RAG. The topics are in the [exploration roadmap](roadmap/README.en.md) and will be linked here once they become public projects.
 
 ---
 
-<sub>All content in this portfolio follows the [intellectual property policy](docs/intellectual-property.en.md): no client or employer data, and the scenarios and metrics in the case studies are synthetic.</sub>
+<sub>This portfolio contains no client or employer data. The scenarios and metrics in the case studies are synthetic.</sub>
