@@ -2,7 +2,7 @@
 
 [🇧🇷 Português](risk-based-quality-strategy.md) · 🇺🇸 English
 
-> **Synthetic scenario.** The company, system, numbers, and names were created for demonstration. They do not represent any real client, employer, or project, in line with the [intellectual property policy](../docs/intellectual-property.en.md).
+> **Illustrative example.** This study shows how I structure a risk-based quality strategy. The company, system, numbers, and names are fictional and do not represent any real client, employer, or project.
 
 ## Summary
 
@@ -10,9 +10,9 @@
 | --- | --- |
 | **Context** | *Agendou*, a fictional online booking platform for clinics, with a web app, a mobile app, and a public API. |
 | **Problem** | Slow releases, regressions reaching production, and a large, slow, flaky UI suite. |
-| **My role** | QA Lead responsible for the quality strategy of three product teams. |
+| **Role** | QA Lead responsible for the quality strategy of three product teams. |
 | **Approach** | Risk map, rebalancing automation across layers, pipeline quality gates, and production monitoring. |
-| **Outcome (synthetic)** | Pipeline feedback from 70 to 15 minutes and critical incidents per quarter from 6 to 1. |
+| **Outcome (illustrative)** | Pipeline feedback from 70 to 15 minutes and critical incidents per quarter from 6 to 1. |
 
 ## 1. Context
 
@@ -20,7 +20,7 @@
 
 ## 2. Diagnosis
 
-Before proposing any tool, I mapped where the risk actually was:
+Before proposing any tool, the first step is mapping where the risk actually is:
 
 - **Incidents from the last 6 months:** most came from integrations (payments, SMS and e-mail notifications), not from the UI.
 - **Business-critical flows:** booking, rescheduling, canceling, and paying.
@@ -56,7 +56,7 @@ The architecture of these layers is in [Quality architecture in the pipeline](..
 | Weeks 9–10 | Load scenarios and production alerts; quality gates agreed with the teams. |
 | Ongoing | Monthly review of risks and incidents, adjusting the strategy. |
 
-## 6. Outcomes (synthetic)
+## 6. Outcomes (illustrative)
 
 | Indicator | Before | After |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ The architecture of these layers is in [Quality architecture in the pipeline](..
 | Manual regression before release | 2 days | 2 hours |
 | Critical incidents per quarter | 6 | 1 |
 
-## 7. What I would take to the next team
+## 7. Lessons from the approach
 
 - A lean suite focused on the right risks builds more trust than hundreds of unfocused tests.
 - A simple risk map aligns product, engineering, and QA better than a coverage metric.
