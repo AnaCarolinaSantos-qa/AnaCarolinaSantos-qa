@@ -1,5 +1,7 @@
 # Projetos públicos
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 Repositórios públicos com exemplos de automação, testes de API e materiais de estudo.
 
 ## Automação web e ponta a ponta

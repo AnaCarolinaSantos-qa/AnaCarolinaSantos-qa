@@ -1,0 +1,11 @@
+config:
+  default: true
+  # Parágrafos longos são normais em texto de portfólio.
+  MD013: false
+  # O subtítulo em negrito logo abaixo do nome é intencional.
+  MD036: false
+  # <br/> nos diagramas Mermaid e <sub> no rodapé.
+  MD033:
+    allowed_elements: [br, sub]
+ignores:
+  - "node_modules/**"

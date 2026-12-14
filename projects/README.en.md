@@ -1,5 +1,7 @@
 # Public projects
 
+[🇧🇷 Português](README.md) · 🇺🇸 English
+
 Public repositories with examples of test automation, API testing, and study materials.
 
 ## Web and end-to-end automation
