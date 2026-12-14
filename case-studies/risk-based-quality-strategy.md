@@ -67,7 +67,7 @@ A arquitetura dessas camadas está em [Arquitetura de qualidade no pipeline](../
 
 ## 7. O que eu levaria para o próximo time
 
-- Menos testes, mais bem posicionados, geram mais confiança do que uma suíte grande.
+- Poucos testes, bem posicionados, geram mais confiança do que uma suíte grande.
 - Um mapa de riscos simples alinha produto, engenharia e QA melhor do que uma métrica de cobertura.
 - Teste intermitente sem dono vira ruído; quarentena com prazo mantém a suíte confiável.
 - Medir em produção mostra se a estratégia de testes está protegendo o que importa.
