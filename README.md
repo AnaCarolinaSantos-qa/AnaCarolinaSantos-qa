@@ -6,7 +6,7 @@
 
 🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-Ajudo times de produto a entregar com confiança: transformo riscos de negócio em uma estratégia de testes clara, coloco a automação certa em cada camada do pipeline e uso observabilidade para encontrar problemas antes do usuário.
+Ajudo times de produto a entregar com confiança: transformo riscos de negócio em uma estratégia de testes clara, coloco a automação certa em cada camada do pipeline e uso observabilidade para encontrar problemas antes que cheguem ao usuário.
 
 São mais de 15 anos em qualidade de software, passando por automação web, mobile e de APIs, testes de performance, observabilidade e arquitetura orientada a eventos.
 
@@ -46,4 +46,4 @@ Estudo aplicações de AI Engineering para qualidade, como avaliação de LLMs e
 
 ---
 
-<sub>Todo conteúdo deste portfólio segue a [política de propriedade intelectual](docs/intellectual-property.md): nada de dados de clientes ou empregadores, e exemplos e métricas são sintéticos.</sub>
+<sub>Todo o conteúdo deste portfólio segue a [política de propriedade intelectual](docs/intellectual-property.md): nada de dados de clientes ou empregadores, e os cenários e métricas dos estudos de caso são sintéticos.</sub>

@@ -26,7 +26,7 @@ flowchart LR
 
 | Camada | Pergunta que responde | Bloqueia o merge ou deploy? |
 | --- | --- | --- |
-| Análise estática e unitários | O código faz o que o desenvolvedor pretendia? | Sim |
+| Análise estática e testes unitários | O código faz o que o desenvolvedor pretendia? | Sim |
 | API e contrato | As regras de negócio e as integrações continuam válidas? | Sim |
 | Smoke E2E | As jornadas críticas funcionam de ponta a ponta? | Sim |
 | Performance | O sistema aguenta a carga esperada dentro do limite acordado? | Sim, para fluxos críticos |

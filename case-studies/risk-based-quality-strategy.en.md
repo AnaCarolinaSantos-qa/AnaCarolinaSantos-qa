@@ -23,7 +23,7 @@
 Before proposing any tool, I mapped where the risk actually was:
 
 - **Incidents from the last 6 months:** most came from integrations (payments, SMS and e-mail notifications), not from the UI.
-- **Business-critical flows:** booking, rescheduling, cancelling, and paying.
+- **Business-critical flows:** booking, rescheduling, canceling, and paying.
 - **Blind spots:** no contract checks between the mobile app and the API, and no alert on the rate of failed bookings in production.
 
 ## 3. Risk map
@@ -67,7 +67,7 @@ The architecture of these layers is in [Quality architecture in the pipeline](..
 
 ## 7. What I would take to the next team
 
-- Fewer, better-placed tests build more trust than a large suite.
+- A lean suite focused on the right risks builds more trust than hundreds of unfocused tests.
 - A simple risk map aligns product, engineering, and QA better than a coverage metric.
 - A flaky test without an owner becomes noise; quarantine with a deadline keeps the suite trustworthy.
 - Measuring in production shows whether the test strategy is protecting what matters.
