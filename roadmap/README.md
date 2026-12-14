@@ -1,11 +1,15 @@
 # Roadmap de exploração
 
-Os tópicos abaixo são interesses e explorações futuras/em andamento, não projetos concluídos nem competências comprovadas por entregas neste repositório:
+🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-- Avaliação de LLMs aplicada a cenários de Quality Engineering
-- RAG e context engineering para apoiar atividades de qualidade
-- Sistemas multiagentes com supervisão human-in-the-loop
-- Governança de autonomia, limites e trilhas de auditoria
-- Exemplos sintéticos de AI-powered Quality Engineering
+> **Em exploração.** Os tópicos abaixo são interesses e estudos em andamento ou futuros. Não são projetos concluídos nem competências comprovadas por entregas neste repositório.
 
-As entradas só serão marcadas como concluídas quando houver artefato público verificável.
+| Tópico | Status |
+| --- | --- |
+| Avaliação de LLMs aplicada a cenários de Quality Engineering | 🔍 Em exploração |
+| RAG e context engineering para apoiar atividades de qualidade | 🔍 Em exploração |
+| Sistemas multiagentes com supervisão human-in-the-loop | 🔍 Em exploração |
+| Governança de autonomia, limites e trilhas de auditoria | 🔍 Em exploração |
+| Exemplos sintéticos de AI-powered Quality Engineering | 🔍 Em exploração |
+
+Uma entrada só será marcada como concluída quando houver artefato público verificável.

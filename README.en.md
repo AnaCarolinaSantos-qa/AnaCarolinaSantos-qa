@@ -1,38 +1,49 @@
 # Ana Carolina Santos
 
-**QA Lead | Quality Strategy & Quality Engineering | QA since 2010**
+**QA Lead · Quality Strategy & Quality Engineering · QA since 2010**
 
-I have worked in software quality since 2010, connecting quality strategy, risk management, and Quality Engineering practices. My experience includes web, mobile, and API automation, performance testing, observability, and software architecture. I also explore AI Engineering for quality, including LLM evaluation and RAG.
+[![Docs quality](https://github.com/AnaCarolinaSantos-qa/AnaCarolinaSantos-qa/actions/workflows/docs-quality.yml/badge.svg)](https://github.com/AnaCarolinaSantos-qa/AnaCarolinaSantos-qa/actions/workflows/docs-quality.yml)
 
-[Versão em português](README.md)
+[🇧🇷 Português](README.md) · 🇺🇸 English
 
-## Core expertise
+I help product teams ship with confidence: I turn business risks into a clear test strategy, put the right automation at each layer of the pipeline, and use observability to catch problems before users do.
 
-- Quality strategy, risk management, and Quality Engineering
-- Web, mobile, and API test automation
-- Performance testing and observability
-- Microservices and event-driven architecture
+I have more than 15 years in software quality, covering web, mobile, and API automation, performance testing, observability, and event-driven architecture.
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/anacarolinadasantos/) · [GitHub](https://github.com/AnaCarolinaSantos-qa)
+
+## What I deliver as a QA Lead
+
+- **Risk-based quality strategy:** I prioritize what to test by business impact, not by test-case volume.
+- **Automation in the right place:** I combine API, contract, UI, and performance tests for fast, reliable feedback in the pipeline.
+- **Quality in production:** I use observability and monitoring to measure the real user experience and close the loop with the team.
+- **More autonomous teams:** I help developers own quality alongside QA through standards, reviews, and mentoring.
+
+## How this shows up in practice
+
+- 📘 [Case study: risk-based quality strategy](case-studies/risk-based-quality-strategy.en.md), an end-to-end synthetic scenario.
+- 🧭 [Quality architecture in the pipeline](architecture/README.en.md), with a diagram of where each kind of test fits.
+- ✅ This repository runs its own CI that lints the Markdown and checks for broken links on every change.
+
+## Featured projects
+
+| Project | What it shows |
+| --- | --- |
+| [robot_framework_qa_starter](https://github.com/AnaCarolinaSantos-qa/robot_framework_qa_starter) | An automation lab with API, UI, mobile, accessibility, and performance examples in Robot Framework. |
+| [testes-e2e-com-cypress](https://github.com/AnaCarolinaSantos-qa/testes-e2e-com-cypress) | End-to-end Cypress scenarios for sign-up, login, sessions, and CRUD. |
+| [Testes_API_NodeJS](https://github.com/AnaCarolinaSantos-qa/Testes_API_NodeJS) | API testing with Node.js, Mocha, Chai, and Supertest. |
+| [zapLink](https://github.com/AnaCarolinaSantos-qa/zapLink) | A virtual service-booking app built with Vue.js, Node.js, and MongoDB, with API tests. |
+
+[See all public projects →](projects/README.en.md)
 
 ## Technologies
 
 `Robot Framework` · `Playwright` · `Cypress` · `Appium` · `k6` · `.NET` · `SQL Server` · `Azure Event Hubs` · `Dynatrace`
 
-## Public projects
+## Exploring now
 
-- [testes-e2e-com-cypress](https://github.com/AnaCarolinaSantos-qa/testes-e2e-com-cypress) — Cypress scenarios for sign-up, login, sessions, and CRUD.
-- [Testes_API_NodeJS](https://github.com/AnaCarolinaSantos-qa/Testes_API_NodeJS) — API testing exercises with Node.js, Mocha, Chai, and Supertest.
-- [zapLink](https://github.com/AnaCarolinaSantos-qa/zapLink) — a virtual service-booking app built with Vue.js, Node.js, and MongoDB, with API tests.
-- [CypressCucumber](https://github.com/AnaCarolinaSantos-qa/CypressCucumber) — Cypress/Cucumber automation for a local form.
-- [cypress_boilerplate](https://github.com/AnaCarolinaSantos-qa/cypress_boilerplate) — a starter structure for Cypress automation projects.
-- [API_Restful_Sinatra](https://github.com/AnaCarolinaSantos-qa/API_Restful_Sinatra) — API testing with Sinatra, RSpec, and MongoDB.
-- [robot_framework_qa_starter](https://github.com/AnaCarolinaSantos-qa/robot_framework_qa_starter) — an automation lab with API, UI, mobile, accessibility, and performance examples.
-- [rocklov](https://github.com/AnaCarolinaSantos-qa/rocklov) — a course project with API and web scenarios using Ruby, RSpec, and Cucumber.
-- [NinjaWeek](https://github.com/AnaCarolinaSantos-qa/NinjaWeek) — materials and exercises from a week of QA study.
-- [RobotFrameworkWeek](https://github.com/AnaCarolinaSantos-qa/RobotFrameworkWeek) — Robot Framework study materials and examples.
+I am exploring AI Engineering for quality, such as LLM evaluation and RAG. The topics are in the [exploration roadmap](roadmap/README.en.md) and will only be marked as done once there is a public artifact.
 
-## Portfolio
+---
 
-- [Intellectual property policy](docs/intellectual-property.md)
-- [Case studies](case-studies/README.md)
-- [Architecture](architecture/README.md)
-- [Exploration roadmap](roadmap/README.md)
+<sub>All content in this portfolio follows the [intellectual property policy](docs/intellectual-property.en.md): no client or employer data, and examples and metrics are synthetic.</sub>

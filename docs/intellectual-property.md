@@ -1,5 +1,7 @@
 # Política de propriedade intelectual e publicação
 
+🇧🇷 Português · [🇺🇸 English](intellectual-property.en.md)
+
 Esta política define o que pode ser incluído neste portfólio público.
 
 ## Permitido
