@@ -29,6 +29,7 @@ São mais de 15 anos em qualidade de software, passando por automação web, mob
 
 | Projeto | O que demonstra |
 | --- | --- |
+| [playwright-qa-harness](https://github.com/AnaCarolinaSantos-qa/playwright-qa-harness) | Harness de testes com Playwright e TypeScript contra o OWASP Juice Shop: API, UI e acessibilidade, CI diário e dashboard de métricas. |
 | [testes-e2e-com-cypress](https://github.com/AnaCarolinaSantos-qa/testes-e2e-com-cypress) | Cenários ponta a ponta com Cypress para cadastro, login, sessão e CRUD. |
 | [Testes_API_NodeJS](https://github.com/AnaCarolinaSantos-qa/Testes_API_NodeJS) | Testes de API com Node.js, Mocha, Chai e Supertest. |
 | [zapLink](https://github.com/AnaCarolinaSantos-qa/zapLink) | Aplicação de agenda virtual em Vue.js, Node.js e MongoDB, com testes da API. |
