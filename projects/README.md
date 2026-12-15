@@ -6,6 +6,7 @@ Repositórios públicos com exemplos de automação, testes de API e materiais d
 
 ## Automação web e ponta a ponta
 
+- [playwright-qa-harness](https://github.com/AnaCarolinaSantos-qa/playwright-qa-harness) — harness Playwright + TypeScript contra o OWASP Juice Shop, com testes de API, UI e acessibilidade, CI diário e dashboard de métricas.
 - [testes-e2e-com-cypress](https://github.com/AnaCarolinaSantos-qa/testes-e2e-com-cypress) — cenários Cypress de cadastro, login, sessão e CRUD.
 - [CypressCucumber](https://github.com/AnaCarolinaSantos-qa/CypressCucumber) — automação Cypress/Cucumber de um formulário local.
 - [cypress_boilerplate](https://github.com/AnaCarolinaSantos-qa/cypress_boilerplate) — estrutura inicial para automação com Cypress.

@@ -29,6 +29,7 @@ I have more than 15 years of experience in software quality, covering web, mobil
 
 | Project | What it shows |
 | --- | --- |
+| [playwright-qa-harness](https://github.com/AnaCarolinaSantos-qa/playwright-qa-harness) | A Playwright and TypeScript test harness against OWASP Juice Shop: API, UI, and accessibility tests, daily CI, and a metrics dashboard. |
 | [testes-e2e-com-cypress](https://github.com/AnaCarolinaSantos-qa/testes-e2e-com-cypress) | End-to-end Cypress scenarios for sign-up, login, sessions, and CRUD. |
 | [Testes_API_NodeJS](https://github.com/AnaCarolinaSantos-qa/Testes_API_NodeJS) | API testing with Node.js, Mocha, Chai, and Supertest. |
 | [zapLink](https://github.com/AnaCarolinaSantos-qa/zapLink) | A virtual service-booking app built with Vue.js, Node.js, and MongoDB, with API tests. |

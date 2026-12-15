@@ -6,6 +6,7 @@ Public repositories with examples of test automation, API testing, and study mat
 
 ## Web and end-to-end automation
 
+- [playwright-qa-harness](https://github.com/AnaCarolinaSantos-qa/playwright-qa-harness) — a Playwright + TypeScript harness against OWASP Juice Shop, with API, UI, and accessibility tests, daily CI, and a metrics dashboard.
 - [testes-e2e-com-cypress](https://github.com/AnaCarolinaSantos-qa/testes-e2e-com-cypress) — Cypress scenarios for sign-up, login, sessions, and CRUD.
 - [CypressCucumber](https://github.com/AnaCarolinaSantos-qa/CypressCucumber) — Cypress/Cucumber automation for a local form.
 - [cypress_boilerplate](https://github.com/AnaCarolinaSantos-qa/cypress_boilerplate) — a starter structure for Cypress automation.
